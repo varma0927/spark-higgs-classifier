@@ -1,0 +1,7 @@
+✅ Wrote Tableau exports into data/tableau/
+Folders:
+ - data/tableau/class_distribution_csv
+ - data/tableau/null_counts_csv
+ - data/tableau/feature_summary_csv  (computed on 20% sample)
+ - data/tableau/higgs_sample_csv     (200,000 rows)
+Total EDA export time (sec): 18.26

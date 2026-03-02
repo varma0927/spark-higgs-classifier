@@ -1,0 +1,17 @@
+model,actual,predicted,count
+LogReg,0,0,159578
+LogReg,0,1,150623
+LogReg,1,0,90108
+LogReg,1,1,260115
+LinearSVC,0,0,128891
+LinearSVC,0,1,181310
+LinearSVC,1,0,59200
+LinearSVC,1,1,291023
+RandomForest,0,0,203625
+RandomForest,0,1,106576
+RandomForest,1,0,86932
+RandomForest,1,1,263291
+GBT,0,0,215499
+GBT,0,1,94702
+GBT,1,0,91368
+GBT,1,1,258855

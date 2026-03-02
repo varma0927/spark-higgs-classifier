@@ -1,0 +1,45 @@
+Schema:
+root
+ |-- label: double (nullable = true)
+ |-- f1: double (nullable = true)
+ |-- f2: double (nullable = true)
+ |-- f3: double (nullable = true)
+ |-- f4: double (nullable = true)
+ |-- f5: double (nullable = true)
+ |-- f6: double (nullable = true)
+ |-- f7: double (nullable = true)
+ |-- f8: double (nullable = true)
+ |-- f9: double (nullable = true)
+ |-- f10: double (nullable = true)
+ |-- f11: double (nullable = true)
+ |-- f12: double (nullable = true)
+ |-- f13: double (nullable = true)
+ |-- f14: double (nullable = true)
+ |-- f15: double (nullable = true)
+ |-- f16: double (nullable = true)
+ |-- f17: double (nullable = true)
+ |-- f18: double (nullable = true)
+ |-- f19: double (nullable = true)
+ |-- f20: double (nullable = true)
+ |-- f21: double (nullable = true)
+ |-- f22: double (nullable = true)
+ |-- f23: double (nullable = true)
+ |-- f24: double (nullable = true)
+ |-- f25: double (nullable = true)
+ |-- f26: double (nullable = true)
+ |-- f27: double (nullable = true)
+ |-- f28: double (nullable = true)
+
+Rows loaded: 11,000,000
+Columns: 29
+Label distribution:
++-----+-------+
+|label|  count|
++-----+-------+
+|  0.0|5170877|
+|  1.0|5829123|
++-----+-------+
+
+Cached dataset with MEMORY_AND_DISK
+Wrote Parquet to: data/parquet/higgs
+Ingest total time (sec): 138.48
